@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+firebase-admin
+google-generativeai
+python-dotenv
+httpx
+edge-tts
+aiofiles
+requests
+Pillow
